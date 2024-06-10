@@ -6,7 +6,7 @@ Welcome to the AssistantAI wiki!
 - Create a assistant AI to chat **about a user knowledge base** (.pdf, .md, data from a local database, etc ..)
 - Use OpenAI / AWS Bedrock
 - Spring Boot AI / LangChain4J
-- MongoDB vecor
+- MongoDB vector
 
 # Tech stack
 
