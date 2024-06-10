@@ -15,8 +15,8 @@ Welcome to the AssistantAI wiki!
 - Run/Test Local Models: [ollama](https://ollama.com/) / [LM Studio](https://lmstudio.ai/)
 - VectorDB: [MongoDB](https://www.mongodb.com/atlas) / [Astra](https://www.datastax.com/products/datastax-astra)
 - Java: 
-    - **LangChain4J**: [LangChain4J](https://docs.langchain4j.dev/) /  [GitHub](https://github.com/jdubois/2024-LangChain4J-demo)
-    - [Spring Boot AI](https://spring.io/projects/spring-ai) 
+    - **LangChain4J**: [LangChain4J](https://docs.langchain4j.dev/),  [GitHub](https://github.com/jdubois/2024-LangChain4J-demo)
+    - **Spring Boot AI**: [Spring Boot AI](https://spring.io/projects/spring-ai), [Spring AI Bedrock](https://docs.spring.io/spring-ai/reference/api/bedrock.html), [Titan embedings](https://docs.spring.io/spring-ai/reference/api/embeddings/bedrock-titan-embedding.html)
     - Class Configuration
 
 
