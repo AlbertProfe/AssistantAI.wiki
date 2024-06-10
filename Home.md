@@ -10,7 +10,12 @@ Welcome to the AssistantAI wiki!
 
 # Tech stack
 
-to-do
+- Models: [AWS Bedrock](https://aws.amazon.com/bedrock/) / [Azure](https://azure.microsoft.com/en-us/products/machine-learning/generative-ai)
+- Visual Tool: [Flowise](https://flowiseai.com/)
+- Run/Test Local Models: [ollama](https://ollama.com/) / [LM Studio](https://lmstudio.ai/)
+- VectorDB: [MongoDB](https://www.mongodb.com/atlas) / [Astra](https://www.datastax.com/products/datastax-astra)
+- Java: [LangChain4J](https://docs.langchain4j.dev/) / [Spring Boot AI](https://spring.io/projects/spring-ai) / Class Configuration
+
 
 # Project Structure
 
