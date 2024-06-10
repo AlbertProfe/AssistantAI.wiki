@@ -45,6 +45,21 @@ numDimensions: 1536
 similarity: 'dotProduct'
 ```
 
+# Bedrock AWS
+
+## What is Amazon Bedrock?
+
+> **Amazon Bedrock** is a fully managed service that offers a choice of high-performing foundation models (FMs) from leading AI companies like AI21 Labs, Anthropic, Cohere, Meta, Mistral AI, Stability AI, and Amazon through a single API, along with a broad set of capabilities you need to build generative AI applications with security, privacy, and responsible AI.
+
+Using **Amazon Bedrock**, you can **customize the models with your data using techniques such as fine-tuning and Retrieval Augmented Generation (RAG)**, and build agents that execute tasks using your enterprise systems and data sources.
+
+## Amazon Titan Text Embeddings models
+
+![image](https://github.com/AlbertProfe/AssistantAI/assets/20115148/56644a29-c96c-4fa1-92c3-62c653b94cf4)
+![image](https://github.com/AlbertProfe/AssistantAI/assets/20115148/981fed78-61ff-496e-ba9c-50db265d94be)
+![image](https://github.com/AlbertProfe/AssistantAI/assets/20115148/dc51c35e-1dbb-4954-8bad-090d928612cd)
+
+
 # Code
 
 
