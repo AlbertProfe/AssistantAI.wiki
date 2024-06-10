@@ -14,12 +14,12 @@ Welcome to the AssistantAI wiki!
 - Visual Tool: [Flowise](https://flowiseai.com/)
 - Run/Test Local Models: [ollama](https://ollama.com/) / [LM Studio](https://lmstudio.ai/)
 - VectorDB: [MongoDB](https://www.mongodb.com/atlas) / [Astra](https://www.datastax.com/products/datastax-astra)
-- Java: 
+- Java:
+    - **Class Configuration** (not auto-configuration): MongoDB & AWS Bedrock Titan embeddings configuration: `@Bean` and `@Configuration` 
     - **LangChain4J**: [LangChain4J](https://docs.langchain4j.dev/),  [GitHub](https://github.com/jdubois/2024-LangChain4J-demo)
     - **Spring Boot AI**: [Spring Boot AI](https://spring.io/projects/spring-ai), [Spring AI Bedrock](https://docs.spring.io/spring-ai/reference/api/bedrock.html), [Titan embedings](https://docs.spring.io/spring-ai/reference/api/embeddings/bedrock-titan-embedding.html)
-    - Class Configuration
-
-
+    - [Spring AI](https://www.youtube.com/watch?v=aNKDoiOUo9M&ab_channel=SpringDeveloper): [LLM-RAG](https://github.com/spring-tips/llm-rag-with-spring-ai)
+    
 # Project Structure
 
 ![image](https://github.com/AlbertProfe/AssistantAI/assets/20115148/cbe7787d-64ac-4bbe-b439-fea274684ef1)
