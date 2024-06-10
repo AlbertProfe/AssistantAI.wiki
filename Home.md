@@ -14,7 +14,10 @@ Welcome to the AssistantAI wiki!
 - Visual Tool: [Flowise](https://flowiseai.com/)
 - Run/Test Local Models: [ollama](https://ollama.com/) / [LM Studio](https://lmstudio.ai/)
 - VectorDB: [MongoDB](https://www.mongodb.com/atlas) / [Astra](https://www.datastax.com/products/datastax-astra)
-- Java: [LangChain4J](https://docs.langchain4j.dev/) / [Spring Boot AI](https://spring.io/projects/spring-ai) / Class Configuration
+- Java: 
+    - **LangChain4J**: [LangChain4J](https://docs.langchain4j.dev/) /  [GitHub](https://github.com/jdubois/2024-LangChain4J-demo)
+    - [Spring Boot AI](https://spring.io/projects/spring-ai) 
+    - Class Configuration
 
 
 # Project Structure
