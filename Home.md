@@ -22,9 +22,20 @@ Welcome to the AssistantAI wiki!
 - **LangChain4J**: [LangChain4J](https://docs.langchain4j.dev/),  [GitHub](https://github.com/jdubois/2024-LangChain4J-demo)
 - **Spring Boot AI** Starters: [Spring Boot AI](https://spring.io/projects/spring-ai), [Spring AI Bedrock](https://docs.spring.io/spring-ai/reference/api/bedrock.html), [Titan embedings](https://docs.spring.io/spring-ai/reference/api/embeddings/bedrock-titan-embedding.html), MongoDB as vector DB
 - **Spring Boot AI** Starters: [Spring Boot AI](https://spring.io/projects/spring-ai), [Spring AI Chat OpenAI](https://docs.spring.io/spring-ai/reference/api/chat/openai-chat.html)  OpenAI embeddings, MongoDB as vector DB
-    - **ApplicationRuner**: 
+- **ApplicationRuner**: 
         - Spring Boot AI OpenAI, postgress vector DB, pdf source [video](https://www.youtube.com/watch?v=aNKDoiOUo9M&ab_channel=SpringDeveloper) and [Spring AI Chat pdf: code](https://github.com/spring-tips/llm-rag-with-spring-ai).
         - Using `AplicationRunner` with `@Bean` and `@Component`   
+
+| Approach  | Title                           | Description                                                                                                           | Link                                                                                                        |
+|------------------------------------------|------------------------------------------|-----------------------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------|
+| #1 | **Class Configuration** (not auto-configuration) | MongoDB & AWS Bedrock Titan embeddings configuration using `@Bean` and `@Configuration`.                              |                                                                                                             |
+| #2 | **LangChain4J**                           | A demo of LangChain4J for building applications using the LangChain framework.                                         | [LangChain4J](https://docs.langchain4j.dev/), [GitHub](https://github.com/jdubois/2024-LangChain4J-demo)     |
+| #3 | **Spring Boot AI** Starters               | Using Spring Boot AI Starters for Bedrock, Titan embeddings, and MongoDB as a vector database.                         | [Spring Boot AI](https://spring.io/projects/spring-ai), [Spring AI Bedrock](https://docs.spring.io/spring-ai/reference/api/bedrock.html), [Titan embeddings](https://docs.spring.io/spring-ai/reference/api/embeddings/bedrock-titan-embedding.html) |
+| #4 | **Spring Boot AI** Starters               | Using Spring Boot AI Starters for OpenAI embeddings and MongoDB as a vector database.                                  | [Spring Boot AI](https://spring.io/projects/spring-ai), [Spring AI Chat OpenAI](https://docs.spring.io/spring-ai/reference/api/chat/openai-chat.html) |
+| #5 | **ApplicationRunner**                     | Integrating Spring Boot AI with OpenAI, Postgres vector DB, and PDF source using `ApplicationRunner` with `@Bean` and `@Component`. | [video](https://www.youtube.com/watch?v=aNKDoiOUo9M&ab_channel=SpringDeveloper), [Spring AI Chat pdf: code](https://github.com/spring-tips/llm-rag-with-spring-ai)     |
+
+
+
 
 # Embedings & MongoDB data vector
 
