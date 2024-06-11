@@ -8,7 +8,7 @@ Welcome to the AssistantAI wiki!
 - Spring Boot AI / LangChain4J
 - MongoDB vector
 
-# Approache#1
+# Approach#1
 
 - **Class Configuration** (not auto-configuration): MongoDB & AWS Bedrock Titan embeddings configuration: `@Bean` and `@Configuration` 
 
