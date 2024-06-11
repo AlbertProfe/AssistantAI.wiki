@@ -21,7 +21,7 @@ Welcome to the AssistantAI wiki!
 - **Class Configuration** (not auto-configuration): MongoDB & AWS Bedrock Titan embeddings configuration: `@Bean` and `@Configuration` 
 - **LangChain4J**: [LangChain4J](https://docs.langchain4j.dev/),  [GitHub](https://github.com/jdubois/2024-LangChain4J-demo)
 - **Spring Boot AI** Starters: [Spring Boot AI](https://spring.io/projects/spring-ai), [Spring AI Bedrock](https://docs.spring.io/spring-ai/reference/api/bedrock.html), [Titan embedings](https://docs.spring.io/spring-ai/reference/api/embeddings/bedrock-titan-embedding.html), MongoDB as vector DB
-- **Spring Boot AI** Starters: [Spring Boot AI](https://spring.io/projects/spring-ai), [Spring AI Open Chat](https://docs.spring.io/spring-ai/reference/api/chat/openai-chat.html)  OpenAI embeddings, MongoDB as vector DB
+- **Spring Boot AI** Starters: [Spring Boot AI OpenAI, postgress vector, pdf source video](https://spring.io/projects/spring-ai), [Spring AI Chat pdf: code](https://docs.spring.io/spring-ai/reference/api/chat/openai-chat.html)  OpenAI embeddings, MongoDB as vector DB
     - **ApplicationRuner**: [Spring AI](https://www.youtube.com/watch?v=aNKDoiOUo9M&ab_channel=SpringDeveloper) and [LLM-RAG](https://github.com/spring-tips/llm-rag-with-spring-ai). Using `AplicationRunner` with `@Bean` and `@Component`   
 
 # Embedings & MongoDB data vector
