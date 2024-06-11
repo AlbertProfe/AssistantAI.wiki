@@ -22,11 +22,6 @@ Welcome to the AssistantAI wiki!
 - **LangChain4J**: [LangChain4J](https://docs.langchain4j.dev/),  [GitHub](https://github.com/jdubois/2024-LangChain4J-demo)
 - **Spring Boot AI**: [Spring Boot AI](https://spring.io/projects/spring-ai), [Spring AI Bedrock](https://docs.spring.io/spring-ai/reference/api/bedrock.html), [Titan embedings](https://docs.spring.io/spring-ai/reference/api/embeddings/bedrock-titan-embedding.html)
 - **Spring Boot AI**: [Spring AI](https://www.youtube.com/watch?v=aNKDoiOUo9M&ab_channel=SpringDeveloper) and [LLM-RAG](https://github.com/spring-tips/llm-rag-with-spring-ai)
-    
-# Project Structure
-
-![image](https://github.com/AlbertProfe/AssistantAI/assets/20115148/cbe7787d-64ac-4bbe-b439-fea274684ef1)
-
 
 # Embedings & MongoDB data vector
 
@@ -70,9 +65,4 @@ Using **Amazon Bedrock**, you can **customize the models with your data using te
 ![image](https://github.com/AlbertProfe/AssistantAI/assets/20115148/981fed78-61ff-496e-ba9c-50db265d94be)
 ![image](https://github.com/AlbertProfe/AssistantAI/assets/20115148/dc51c35e-1dbb-4954-8bad-090d928612cd)
 
-
-# Code
-
-
-# Output
 
